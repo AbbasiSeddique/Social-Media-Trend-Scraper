@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+.venv
+
+# Node.js / Next.js
+node_modules/
+.next/
+out/
+build/
+coverage/
+.DS_Store
+
+# Logs and Data
+*.log
+*.csv
+output_*.json
+real_data.json
+scraped_data/
+
+# Credentials and Cookies (IMPORTANT)
+fb_cookies.txt
+x_cookies.txt
+x_cookies.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Sensitive Config (If you choose to use .env)
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
